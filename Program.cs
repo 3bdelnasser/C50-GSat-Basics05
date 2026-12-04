@@ -8,18 +8,34 @@
             /*Add a private string password = "secret"; field to a Book class. Try to print it from Main 
             (outside the class). What happens, and why?*/
 
-            Console.WriteLine(Book.password);
+            //Console.WriteLine(Book.password);
 
             /*private members can't be accessed outside its declaration scope
              Compilation Error - Syntax Error*/
+            #endregion
+
+            #region Question 2
+            /*Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why?*/
+
+            Console.WriteLine(Book.copiesInStock);
+
+            /*internal members can be accessed within the project, so it will compile*/
             #endregion
         }
     }
 
     #region Question 1
+    //internal class Book
+    //{
+    //    private string password = "secret";
+    //}
+    #endregion
+
+    #region Question 2
     internal class Book
     {
         private string password = "secret";
+        static internal int copiesInStock = 5;
     }
     #endregion
 }
