@@ -17,9 +17,16 @@
             #region Question 2
             /*Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why?*/
 
-            Console.WriteLine(Book.copiesInStock);
+            //Console.WriteLine(Book.copiesInStock);
 
             /*internal members can be accessed within the project, so it will compile*/
+            #endregion
+
+            #region Question 3
+            /*Add a public string Title; field to Book. Set it and print it from Main.*/
+
+            Book.Title = "Clean Code";
+            Console.WriteLine(Book.Title);
             #endregion
         }
     }
@@ -32,10 +39,19 @@
     #endregion
 
     #region Question 2
+    //internal class Book
+    //{
+    //    private string password = "secret";
+    //    static internal int copiesInStock = 5;
+    //}
+    #endregion
+
+    #region Question 3
     internal class Book
     {
         private string password = "secret";
         static internal int copiesInStock = 5;
+        static public string Title;
     }
     #endregion
 }
