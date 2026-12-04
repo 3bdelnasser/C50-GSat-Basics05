@@ -57,9 +57,18 @@
             #region Question 7
             /*Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.*/
 
-            Genre genre = Genre.Fiction;
+            //Genre genre = Genre.Fiction;
 
-            Console.WriteLine(genre.ToString());
+            //Console.WriteLine(genre.ToString());
+            #endregion
+
+            #region Question 8
+            /*Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and 
+            print the result.*/
+
+            string genreText = "Science";
+
+            Console.WriteLine(Enum.Parse<Genre>(genreText));
             #endregion
         }
     }
@@ -101,7 +110,7 @@
     //enum Genre { Fiction, NonFiction, Science }
     #endregion
 
-    #region Question 6, 7
+    #region Question 6, 7, 8
     enum Genre { Fiction, NonFiction, Science }
     #endregion
 }
