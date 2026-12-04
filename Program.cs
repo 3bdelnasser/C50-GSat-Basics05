@@ -66,9 +66,18 @@
             /*Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and 
             print the result.*/
 
-            string genreText = "Science";
+            //string genreText = "Science";
 
-            Console.WriteLine(Enum.Parse<Genre>(genreText));
+            //Console.WriteLine(Enum.Parse<Genre>(genreText));
+            #endregion
+
+            #region Question 9
+            /*Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to attempt the conversion.
+            Print "Unknown genre" if it fails.*/
+
+            string genreText = "Mystery";
+
+            Console.WriteLine(Enum.TryParse<Genre>(genreText, out Genre genre) ? genre : "Unknown genre");
             #endregion
         }
     }
@@ -110,7 +119,7 @@
     //enum Genre { Fiction, NonFiction, Science }
     #endregion
 
-    #region Question 6, 7, 8
+    #region Question 6, 7, 8, 9
     enum Genre { Fiction, NonFiction, Science }
     #endregion
 }
