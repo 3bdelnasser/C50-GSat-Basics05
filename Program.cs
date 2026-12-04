@@ -25,8 +25,16 @@
             #region Question 3
             /*Add a public string Title; field to Book. Set it and print it from Main.*/
 
-            Book.Title = "Clean Code";
-            Console.WriteLine(Book.Title);
+            //Book.Title = "Clean Code";
+            //Console.WriteLine(Book.Title);
+            #endregion
+
+            #region Question 4
+            /*Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book, assign it Genre.Science, and print it.*/
+
+            Book.genre = Genre.Science;
+
+            Console.WriteLine(Book.genre);
             #endregion
         }
     }
@@ -47,11 +55,20 @@
     #endregion
 
     #region Question 3
+    //internal class Book
+    //{
+    //    private string password = "secret";
+    //    static internal int copiesInStock = 5;
+    //    static public string Title;
+    //}
+    #endregion
+
+    #region Question 4
     internal class Book
     {
-        private string password = "secret";
-        static internal int copiesInStock = 5;
-        static public string Title;
+        static public Genre genre;
     }
+
+    enum Genre { Fiction, NonFiction, Science }
     #endregion
 }
